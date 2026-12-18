@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#efe8d5">
+<title>Mis diarios revolucionarios — Diego Andrés Ferraro</title>
+<meta name="description" content="El diario de campaña de Diego Andrés Ferraro. Coaltown, Wendover, diciembre de 2064.">
+<meta property="og:title" content="Mis diarios revolucionarios · Diego Andrés Ferraro">
+<meta property="og:description" content="Coaltown, Wendover · 2064">
+<meta property="og:image" content="img/retrato.png">
+<link rel="icon" href="star.svg">
+<link rel="preload" href="fonts/front.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="paper.css">
+<script src="entries.js" defer></script><script src="reader.js" defer></script>
+</head>
+<body id="cover">
+<a href="#diary" class="skip" data-t="Saltar al diario|Skip to diary">Saltar al diario</a>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+<symbol id="star" viewBox="0 0 100 100"><path fill="currentColor" stroke="none" d="M50 1 61 37 99 37 68 59 80 96 50 73 20 96 32 59 1 37 39 37Z"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12H19M12 5V19"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M2 9v6 M7 4v16 M12 7v10 M17 2v20 M22 9v6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3L21 12L6 21Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3H10V21H5ZM14 3H19V21H14Z"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4H8V20H5ZM20 4L8 12L20 20Z"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M16 4H19V20H16ZM4 4L16 12L4 20Z"/></symbol>
+<symbol id="mark" viewBox="0 0 24 24"><path d="M6 3H18V21L12 17L6 21Z"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M10 6v8M6 10h8M15 15l6 6"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M1 6h22M1 12h22M1 18h22"/></symbol>
+</svg>
+<header><div class="wrap top">
+ <a href="#cover" class="brand"><svg class="star"><use href="#star"/></svg>D. A. Ferraro</a>
+ <nav id="nav" data-label="Secciones|Sections">
+  <a href="#cover" data-t="Portada|Cover" aria-current="location">Portada</a>
+  <a href="#diary" data-t="Capítulos|Chapters">Capítulos</a>
+  <a href="#people" data-t="Vínculos|Relations">Vínculos</a>
+  <a href="#records" data-t="Discos|Records">Discos</a>
+  <a href="#books" data-t="Lecturas|Reading list">Lecturas</a>
+ </nav>
+ <div class="tools">
+ <a href="#records" class="sound" data-label="Escuchar música|Listen to music"><svg><use href="#bars"/></svg></a>
+ <div class="langs" role="group" data-label="Idioma|Language"><button lang="es" data-lang="es" aria-pressed="true">ES</button><button lang="en" data-lang="en" aria-pressed="false">EN</button></div>
+ <button class="burger" aria-controls="nav" aria-expanded="false" data-label="Menú|Menu"><svg><use href="#menu"/></svg></button>
+ </div>
+</div></header>
+<main>
+<section class="hero">
+ <div class="wrap hero-inner">
+  <div class="covertext">
+   <div class="dateline"><span></span>Coaltown, Wendover <b>✦</b> <span data-t="Diciembre de 2064|December 2064">Diciembre de 2064</span></div>
+   <h1><span data-t="Mis diarios|My revolutionary">Mis diarios</span> <span data-t="revolucionarios|diaries">revolucionarios</span></h1>
+   <blockquote id="speech"></blockquote>
+   <div class="sig">Diego Andrés Ferraro</div>
+   <div class="covercta"><button class="primary" id="read"><svg><use href="#book"/></svg><span data-t="Abrir el diario|Open the diary">Abrir el diario</span></button><button id="resume" hidden></button></div>
+  </div>
+  <div class="papers">
+   <div class="sheet" aria-hidden="true"></div><div class="back-photo" aria-hidden="true"></div>
+   <button id="photo" class="print" data-label="Ampliar fotografía|Enlarge photograph">
+    <span class="shot"><img src="img/escena.webp" alt="Diego Andrés Ferraro" width="1919" height="996" fetchpriority="high"></span>
+    <span class="caption" data-t="Coaltown, diciembre del 64|Coaltown, December ’64">Coaltown, diciembre del 64</span>
+    <span class="tape"></span><span class="magnify"><svg><use href="#zoom"/></svg></span>
+   </button>
+   <div class="roundstamp" aria-hidden="true">
+   <svg viewBox="0 0 152 152"><defs><path id="upper" d="M 19,76 a 57,57 0 0 1 114,0"/><path id="lower" d="M 9,76 a 67,67 0 0 0 134,0"/></defs>
+    <g fill="none" stroke="currentColor"><circle cx="76" cy="76" r="73" stroke-width="3.5"/><circle cx="76" cy="76" r="69"/><circle cx="76" cy="76" r="48" stroke-width="2"/><path d="M36 55H116M36 96H116" stroke-width="2"/></g>
+    <g fill="currentColor" text-anchor="middle"><text><textPath href="#upper" startOffset="50%" data-t="FRENTE DE DEFENSA CIVIL|CIVIL DEFENSE FRONT">FRENTE DE DEFENSA CIVIL</textPath></text><text><textPath href="#lower" startOffset="50%">WENDOVER</textPath></text><text x="76" y="91" class="cdf">CDF</text><text x="76" y="111" class="year">2064</text></g>
+    <use href="#star" x="68" y="34" width="16" height="16"/><use href="#star" x="11" y="79" width="13" height="13"/><use href="#star" x="128" y="79" width="13" height="13"/>
+   </svg></div>
+  </div>
+ </div>
+</section>
+<section class="ink chapters" id="diary"><div class="wrap">
+ <div class="sectionhead"><h2 data-t="Índice del diario|Diary contents"></h2><div class="rule"></div><span class="mono" data-t="Apuntes de campo|Field notes"></span></div>
+ <div id="rows"></div>
+</div></section>
+<section class="content" id="people"><div class="wrap">
+ <div class="sectionhead"><h2 data-t="Vínculos|Relations"></h2><div class="rule"></div><svg class="star"><use href="#star"/></svg></div>
+ <div class="friends"><div id="names"></div><div id="memo" aria-live="polite"></div></div>
+</div></section>
+<section class="ink content" id="records"><div class="wrap">
+ <div class="sectionhead"><h2 data-t="Mis discos|My records"></h2><div class="rule"></div><svg><use href="#bars"/></svg></div>
+ <div class="listening"><div class="album"><div class="vinyl"></div><img id="coverArt" alt="" width="600" height="600" loading="lazy"></div>
+  <div class="playback"><div id="tracks"></div>
+  <div class="controls">
+   <button id="prevSong" data-label="Pista anterior|Previous track"><svg><use href="#prev"/></svg></button>
+   <button id="toggle"><svg><use href="#play"/></svg></button>
+   <button id="nextSong" data-label="Pista siguiente|Next track"><svg><use href="#next"/></svg></button>
+   <input type="range" min="0" max="100" value="0" step=".01" id="scrub" data-label="Posición de reproducción|Playback position"><time id="clock">0:00</time>
+  </div>
+  <div class="under"><span id="audstatus" role="status"></span><a href="https://music.apple.com" id="listen" target="_blank" rel="noopener">Apple Music</a></div>
+  <audio id="music" preload="none"></audio></div>
+ </div>
+</div></section>
+<section class="content" id="books"><div class="wrap">
+ <div class="sectionhead"><h2 data-t="Lecturas|Reading list"></h2><div class="rule"></div><svg class="star"><use href="#star"/></svg></div>
+ <div id="shelf"></div>
+</div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#cover"><svg class="star"><use href="#star"/></svg>D. A. Ferraro</a><span data-t="After the Flash 9 · Recuerdos privados del personaje.|After the Flash 9 · Private character recollections."></span><b>kommuniski</b></div></footer>
+<dialog id="reader" aria-labelledby="chapterTitle"></dialog>
+<dialog id="zoomed" data-label="Fotografía|Photograph"></dialog>
+</body></html>
